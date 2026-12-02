@@ -2773,3 +2773,29 @@ img {
         min-width: 44px;
     }
 }
+
+.photo-item-image {
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.photo-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.photo-item-image img.rotate-90 {
+    transform: rotate(90deg);
+}
+
+.photo-item-image img.rotate-minus-90 {
+    transform: rotate(-90deg);
+}
+
+.photo-item-image img.rotate-180 {
+    transform: rotate(180deg);
+}
